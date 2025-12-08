@@ -1,0 +1,22 @@
+kafka:
+  bootstrap_servers: "localhost:9092"
+  topics:
+    trades_raw: "trades_raw"
+    tweets_raw: "tweets_raw" 
+    price_alerts: "price_alerts"
+  consumer_group: "crypto_sentiment_group"
+
+producers:
+  binance:
+    symbols: ["btcusdt", "ethusdt"]
+    reconnect_attempts: 5
+  twitter:
+    track_terms: ["BTC", "Bitcoin", "ETH", "Ethereum", "SOL", "Solana", "ADA", "Cardano", "DOT", "Polkadot", "crypto", "bullish", "bearish"]
+    languages: ["en"]
+
+streaming:
+  checkpoint_location: "/tmp/checkpoints/crypto_sentiment"
+  watermark_trades: "1 minute"
+  watermark_tweets: "2 minutes"
+  window_duration: "5 minutes"
+  window_slide: "1 minute"

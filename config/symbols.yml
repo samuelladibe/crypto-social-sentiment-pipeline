@@ -1,0 +1,11 @@
+crypto_symbols:
+  mapping:
+    "BTC": ["bitcoin", "btc", "bit coin"]
+    "ETH": ["ethereum", "eth", "ether"] 
+    "SOL": ["solana", "sol"]
+    "ADA": ["cardano", "ada"]
+    "DOT": ["polkadot", "dot"]
+    
+sentiment:
+  positive_terms: ["bull", "bullish", "moon", "rocket", "buy", "long", "pump", "breakout", "rally", "surge", "soaring", "green", "profit"]
+  negative_terms: ["bear", "bearish", "dump", "sell", "short", "crash", "correction", "drop", "plunge", "red", "loss", "warning", "danger"]
